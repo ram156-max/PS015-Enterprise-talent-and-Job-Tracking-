@@ -1,0 +1,29 @@
+{
+  "name": "enterprise-talent-portal-backend",
+  "version": "1.0.0",
+  "description": "Enterprise Talent Acquisition & Job Application Tracking Portal with JWT & Round-Robin Load Balancing",
+  "main": "src/cluster.js",
+  "scripts": {
+    "start": "node src/cluster.js",
+    "cluster": "node src/cluster.js",
+    "worker": "node src/server.js",
+    "lb": "node src/load-balancer.js"
+  },
+  "keywords": [
+    "jwt",
+    "load-balancer",
+    "round-robin",
+    "crud",
+    "talent-acquisition",
+    "ats"
+  ],
+  "author": "Enterprise Talent Systems",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
